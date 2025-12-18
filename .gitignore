@@ -1,0 +1,5 @@
+./gen_grasp/assets/data
+**/*.egg-info
+.vscode/
+**/__pycache__/
+**/*.pyc

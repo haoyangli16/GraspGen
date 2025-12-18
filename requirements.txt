@@ -1,0 +1,7 @@
+coacd
+omegaconf
+loguru
+paramiko
+git+https://github.com/KolinGuo/RealRobot.git  # basic modules
+https://github.com/haosulab/SAPIEN/releases/download/nightly/sapien-3.0.0.dev20240310+286920d-cp310-cp310-manylinux2014_x86_64.whl  # sapien
+https://github.com/KolinGuo/MPlib/releases/download/nightly/mplib-0.1.1.dev20240220+git.c647ab98-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl # mplib
